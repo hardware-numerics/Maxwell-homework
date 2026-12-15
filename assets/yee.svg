@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+<title>TEz Yee cell and leapfrog time levels</title>
+<desc>Ex and Jx are on horizontal edges, Ey and Jy on vertical edges, Hz and Kz in the centre. K and E are sampled at integer time levels, H and J at half steps.</desc>
+<rect width="800" height="360" fill="#081725" rx="18"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#fff3d8" font-size="17">
+<text x="202" y="37" font-size="21">One Yee cell</text>
+<text x="595" y="37" font-size="21">One time step</text>
+<g stroke="#61869b" stroke-width="2" fill="none">
+<rect x="98" y="91" width="210" height="210"/>
+<path d="M398 30V330 M440 195H750"/>
+<path d="M455 150V219 M595 150V219 M735 150V219" stroke-dasharray="4 5"/>
+</g>
+<g stroke="#68e9ce" stroke-width="4" fill="none">
+<path d="M158 91h90l-12 -8m12 8l-12 8M158 301h90l-12 -8m12 8l-12 8"/>
+<path d="M98 242v-92l-8 12m8 -12l8 12M308 242v-92l-8 12m8 -12l8 12"/>
+</g>
+<g fill="#68e9ce">
+<text x="203" y="75">Eₓ, Jₓ</text><text x="203" y="330">Eₓ, Jₓ</text>
+<text x="54" y="202">Eᵧ, Jᵧ</text><text x="351" y="202">Eᵧ, Jᵧ</text>
+<text x="455" y="135">E</text><text x="595" y="135">J</text><text x="735" y="135">E</text>
+</g>
+<g fill="#ffce79">
+<circle cx="203" cy="196" r="13" stroke="#ffce79" stroke-width="2" fill="none"/><circle cx="203" cy="196" r="4"/>
+<text x="203" y="235">H<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan>, K<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan></text>
+<text x="455" y="241">K<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan></text><text x="595" y="241">H<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan></text><text x="735" y="241">K<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan></text>
+</g>
+<g fill="#fff3d8">
+<circle cx="455" cy="195" r="5"/><circle cx="595" cy="195" r="5"/><circle cx="735" cy="195" r="5"/>
+<text x="455" y="89">n</text><text x="595" y="89">n + ½</text><text x="735" y="89">n + 1</text>
+<text x="595" y="309">Update order</text><text x="595" y="335">K<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan> → H<tspan dy="4" font-size="13">z</tspan><tspan dy="-4">​</tspan> → J → E</text>
+</g></g></svg>
